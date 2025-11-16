@@ -1,0 +1,4 @@
+20 3
+alloc 64 2
+write 123 2 0
+syscall 399 2
